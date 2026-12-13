@@ -1,0 +1,37 @@
+<resources>
+    <string name="lab_open_controls">Mali</string>
+    <string name="lab_controls">Session controls</string>
+    <string name="lab_open_controls_hint">Refresh rate, brightness, screen pinning and files</string>
+    <string name="lab_brightness">Screen brightness</string>
+    <string name="lab_brightness_auto">Use Android brightness</string>
+    <string name="lab_cpu">CPU recovery mode</string>
+    <string name="lab_restart">Restart iOS</string>
+    <string name="lab_restart_note">Renderer and iOS refresh changes apply after restarting iOS.</string>
+    <string name="lab_restart_message">Save open documents and game progress before restarting iOS.</string>
+    <string name="lab_restarting">Restarting iOS…</string>
+    <string name="lab_pin">Pin screen</string>
+    <string name="lab_pin_message">Android will ask you to confirm. Hold both volume keys for a second to exit. You can also use the unpin action shown by Android.</string>
+    <string name="lab_pin_error">Android could not pin the screen. Check screen pinning in your device settings.</string>
+    <string name="lab_unpin_error">Use the unpin action shown by Android.</string>
+    <string name="lab_refresh">Refresh rate</string>
+    <string name="lab_refresh_auto">Automatic</string>
+    <string name="lab_refresh_button">Refresh rate · %1$s</string>
+    <string name="lab_wait_frames">Measuring frames…</string>
+    <string name="lab_frame_counts">GPU %1$.1f fps · display socket %2$.1f fps</string>
+    <string name="lab_status">Screen %1$.1f Hz · battery %2$s\n%3$s</string>
+    <string name="lab_official">Official iDroid releases</string>
+    <string name="lab_official_detail">Separate app on GitHub</string>
+    <string name="lab_restore_link">Download supported IPSW from Apple</string>
+    <string name="lab_restore_detail">iPhone 14 · iOS 27.2.1 (24B156)</string>
+    <string name="lab_toggle_controls">Mali button on screen</string>
+    <string name="lab_visible">Visible</string>
+    <string name="lab_hidden">Hidden</string>
+    <string name="lab_import">Import file</string>
+    <string name="lab_export">Export file</string>
+    <string name="lab_files_empty">There are no files in the local iOS Downloads folder.</string>
+    <string name="lab_unpin_for_files">Unpin the screen to use the Android file picker.</string>
+    <string name="lab_no_picker">No Android document picker is available.</string>
+    <string name="lab_file_imported">Added to iOS Downloads: %1$s</string>
+    <string name="lab_file_exported">Saved file: %1$s</string>
+    <string name="lab_file_failed">Could not transfer: %1$s</string>
+</resources>

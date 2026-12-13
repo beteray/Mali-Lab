@@ -1,0 +1,37 @@
+<resources>
+    <string name="lab_open_controls">Mali</string>
+    <string name="lab_controls">Sterowanie sesją</string>
+    <string name="lab_open_controls_hint">Odświeżanie, jasność, przypięcie i pliki</string>
+    <string name="lab_brightness">Jasność ekranu</string>
+    <string name="lab_brightness_auto">Użyj jasności Androida</string>
+    <string name="lab_cpu">Tryb awaryjny CPU</string>
+    <string name="lab_restart">Restart iOS</string>
+    <string name="lab_restart_note">Zmiany renderera i limitu iOS zastosują się po restarcie iOS.</string>
+    <string name="lab_restart_message">Zapisz otwarte dokumenty i stan gry przed restartem iOS.</string>
+    <string name="lab_restarting">Ponowne uruchamianie iOS…</string>
+    <string name="lab_pin">Przypnij ekran</string>
+    <string name="lab_pin_message">Android poprosi o potwierdzenie. Przytrzymaj oba przyciski głośności przez sekundę, aby wyjść. Możesz także użyć sposobu odpinania wskazanego przez Androida.</string>
+    <string name="lab_pin_error">Android nie uruchomił przypięcia. Sprawdź ustawienia przypinania ekranu w HyperOS.</string>
+    <string name="lab_unpin_error">Użyj sposobu odpinania wskazanego przez Androida.</string>
+    <string name="lab_refresh">Odświeżanie</string>
+    <string name="lab_refresh_auto">Automatyczne</string>
+    <string name="lab_refresh_button">Odświeżanie · %1$s</string>
+    <string name="lab_wait_frames">Pomiar klatek…</string>
+    <string name="lab_frame_counts">GPU %1$.1f kl./s · łącze obrazu %2$.1f kl./s</string>
+    <string name="lab_status">Ekran %1$.1f Hz · bateria %2$s\n%3$s</string>
+    <string name="lab_official">Oficjalne wydania iDroid</string>
+    <string name="lab_official_detail">Osobna aplikacja na GitHubie</string>
+    <string name="lab_restore_link">Pobierz obsługiwany IPSW od Apple</string>
+    <string name="lab_restore_detail">iPhone 14 · iOS 27.2.1 (24B156)</string>
+    <string name="lab_toggle_controls">Przycisk Mali na ekranie</string>
+    <string name="lab_visible">Widoczny</string>
+    <string name="lab_hidden">Ukryty</string>
+    <string name="lab_import">Importuj plik</string>
+    <string name="lab_export">Eksportuj plik</string>
+    <string name="lab_files_empty">W lokalnym folderze Pobrane iOS nie ma plików do eksportu.</string>
+    <string name="lab_unpin_for_files">Odepnij ekran, by otworzyć wybór plików Androida.</string>
+    <string name="lab_no_picker">Brak aplikacji Androida do wybierania plików.</string>
+    <string name="lab_file_imported">Dodano do Pobranych w iOS: %1$s</string>
+    <string name="lab_file_exported">Zapisano plik: %1$s</string>
+    <string name="lab_file_failed">Nie udało się przenieść: %1$s</string>
+</resources>

@@ -1,0 +1,20 @@
+<resources>
+    <string name="lab_find_devices">Find Devices</string>
+    <string name="lab_apple_account">Apple Account</string>
+    <string name="lab_facetime_link">Open a FaceTime invitation</string>
+    <string name="lab_facetime_help">FaceTime help</string>
+    <string name="lab_open_browser">Open in browser</string>
+    <string name="lab_bad_facetime_link">Paste a full invitation from facetime.apple.com.</string>
+    <string name="lab_no_browser">Android could not find an app for this address.</string>
+    <string name="lab_apple_services">Apple services on the web</string>
+    <string name="lab_apple_services_detail">iCloud, Find Devices, Apple Music and FaceTime invitations</string>
+    <string name="lab_unpin_for_services">Unpin the screen to use the Android browser.</string>
+    <string name="lab_overlay_format">Screen %1$.0f Hz · GPU %2$.0f fps · compositor %3$.0f fps · socket %4$.0f fps</string>
+    <string name="lab_diagnostics_overlay">Show frame rate overlay</string>
+    <string name="lab_mute">Mute iOS audio</string>
+    <string name="lab_ios_home">iOS Home Screen</string>
+    <string name="lab_guest_not_ready">Wait for iOS to finish starting.</string>
+    <string name="lab_pacing_p95"> · P95 %1$.2f ms</string>
+    <string name="lab_gpu_output">GPU output scale · takes effect after restarting iOS</string>
+    <string name="lab_gpu_output_current">GPU output · %1$d%%</string>
+</resources>

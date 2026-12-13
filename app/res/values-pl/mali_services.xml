@@ -1,0 +1,20 @@
+<resources>
+    <string name="lab_find_devices">Znajdź urządzenia</string>
+    <string name="lab_apple_account">Konto Apple</string>
+    <string name="lab_facetime_link">Otwórz zaproszenie FaceTime</string>
+    <string name="lab_facetime_help">Pomoc z FaceTime</string>
+    <string name="lab_open_browser">Otwórz w przeglądarce</string>
+    <string name="lab_bad_facetime_link">Wklej pełny link zaproszenia z facetime.apple.com.</string>
+    <string name="lab_no_browser">Android nie znalazł aplikacji do otwarcia tego adresu.</string>
+    <string name="lab_apple_services">Usługi Apple w przeglądarce</string>
+    <string name="lab_apple_services_detail">iCloud, Znajdź, Apple Music i FaceTime przez zaproszenie</string>
+    <string name="lab_unpin_for_services">Odepnij ekran, by otworzyć przeglądarkę Androida.</string>
+    <string name="lab_overlay_format">Ekran %1$.0f Hz · GPU %2$.0f kl./s · kompozytor %3$.0f kl./s · łącze %4$.0f kl./s</string>
+    <string name="lab_diagnostics_overlay">Pokaż licznik FPS na ekranie</string>
+    <string name="lab_mute">Wycisz dźwięk iOS</string>
+    <string name="lab_ios_home">Ekran początkowy iOS</string>
+    <string name="lab_guest_not_ready">Poczekaj, aż iOS się uruchomi.</string>
+    <string name="lab_pacing_p95"> · P95 %1$.2f ms</string>
+    <string name="lab_gpu_output">Skala bufora wyjściowego GPU · po restarcie iOS</string>
+    <string name="lab_gpu_output_current">Wyjście GPU · %1$d%%</string>
+</resources>
